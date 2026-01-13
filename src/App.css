@@ -1,0 +1,49 @@
+/* container */
+.menu-container{
+  padding: 20px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* hamburger button */
+.hamburger-btn{
+  font-size: 28px;
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+/* hover effect for button */
+.hamburger-btn:hover{
+  background-color: #005bb5;
+}
+/* menu items */
+.menu-items{
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0 0;
+}
+.hide{
+  display: none;
+}
+/* show menu when state is true */
+.show{
+  display: block;
+}
+/* individual menu item */
+.menu-items li {
+  padding: 10px 0;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #f0f0f0;
+  margin: 5px 0;
+  border-radius: 5px;
+  transition: background 0.2s;
+}
+/* hover effect on menu items */
+.menu-items li:hover{
+  background-color: #d9eaff;
+}
